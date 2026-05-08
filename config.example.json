@@ -1,0 +1,5 @@
+{
+  "flickr_api_key": "YOUR_FLICKR_API_KEY",
+  "flickr_api_secret": "YOUR_FLICKR_API_SECRET",
+  "google_credentials_file": "credentials.json"
+}

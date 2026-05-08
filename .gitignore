@@ -1,0 +1,13 @@
+config.json
+credentials.json
+client_secret_*.json
+data/
+*.pyc
+__pycache__/
+.venv/
+venv/
+.DS_Store
+*.tmp
+.claude/
+.idea/
+.vscode/
